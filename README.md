@@ -2,7 +2,7 @@
 
 A standalone Rust demo that parses a **2-of-3 P2WSH multisig** descriptor using [BDK](https://bitcoindevkit.org/) and derives deterministic receive/change addresses from it.
 
-Built as a competency submission for the **Summer of Bitcoin 2025** proposal to add multisig support to [Cove](https://github.com/bitcoinppl/cove).
+Built as a competency submission for the **Summer of Bitcoin 2026** proposal to add multisig support to [Cove](https://github.com/bitcoinppl/cove).
 
 ## What it demonstrates
 
